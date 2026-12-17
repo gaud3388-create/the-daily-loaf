@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Small-batch breads, pastries, and cakes, baked fresh every morning at The Daily Loaf." />
+    <meta name="theme-color" content="#f7f2e9" />
+    <title>The Daily Loaf — A little good, every day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="top-strip">
+      <span>Fresh from the oven, every morning</span>
+      <span class="top-strip-note">Free local delivery on orders over ₹999</span>
+      <a href="#menu">See what's baking <span aria-hidden="true">↓</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="The Daily Loaf home">
+        <span class="brand-mark" aria-hidden="true">dl</span>
+        <span class="brand-name">the daily <strong>loaf</strong><small>BAKED WITH A LITTLE LOVE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Find us</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-button" type="button" aria-label="Open your basket">
+          <span aria-hidden="true">♧</span>
+          <span>Basket</span>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="Welcome to The Daily Loaf">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> YOUR NEIGHBOURHOOD BAKERY</p>
+          <h1>A little good,<br /> baked <em>every day.</em></h1>
+          <p class="hero-description">Slow mornings, warm bread, one more flaky croissant. Find your everyday favourite, made from scratch in our little bakery.</p>
+          <div class="hero-actions">
+            <a class="hero-cta" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#story">Get to know us</a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span> Naturally leavened. Locally loved.</div>
+          <span class="hero-doodle" aria-hidden="true">✳</span>
+        </div>
+        <div class="hero-art">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=85" alt="Freshly baked artisan loaves cooling in the bakery" />
+          <div class="hero-sticker"><span>BAKED</span><strong>with<br />♥</strong><span>GOODNESS</span></div>
+          <div class="hero-caption"><span class="caption-dot"></span> Out of the oven at 6am</div>
+          <div class="hero-image-label">GOOD THINGS<br />TAKE TIME.</div>
+        </div>
+      </section>
+
+      <section class="promise-row" aria-label="Our bakery promises">
+        <div><span class="promise-icon" aria-hidden="true">✳</span><span><strong>Made from scratch</strong><small>Every single morning</small></span></div>
+        <div><span class="promise-icon" aria-hidden="true">♡</span><span><strong>Good, honest ingredients</strong><small>Nothing you can't pronounce</small></span></div>
+        <div><span class="promise-icon" aria-hidden="true">⌂</span><span><strong>Your local little bakery</strong><small>Always happy to see you</small></span></div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> FRESH FROM OUR KITCHEN</p>
+            <h2>The good stuff<span>.</span></h2>
+            <p class="section-intro">A few of our most-loved bakes, ready to make your day.</p>
+          </div>
+          <a class="view-all" href="#menu">Baked fresh daily <span aria-hidden="true">✳</span></a>
+        </div>
+        <div class="filter-row" aria-label="Filter menu by category">
+          <button class="filter-chip is-active" type="button" data-category="All" aria-pressed="true">Everything</button>
+          <button class="filter-chip" type="button" data-category="Bread" aria-pressed="false">Bread</button>
+          <button class="filter-chip" type="button" data-category="Pastries" aria-pressed="false">Pastries</button>
+          <button class="filter-chip" type="button" data-category="Cakes" aria-pressed="false">Cakes</button>
+          <button class="filter-chip" type="button" data-category="Cookies" aria-pressed="false">Cookies &amp; treats</button>
+        </div>
+        <form class="search-form" role="search">
+          <label class="visually-hidden" for="site-search">Search the bakery menu</label>
+          <span aria-hidden="true">⌕</span>
+          <input id="site-search" type="search" placeholder="Looking for something lovely?" autocomplete="off" />
+        </form>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">☕</span>
+          <h3>Nothing in the oven by that name</h3>
+          <p>Try another search or browse all of our fresh bakes.</p>
+          <button type="button" class="reset-button">Show me everything</button>
+        </div>
+      </section>
+
+      <section class="story-section" id="story">
+        <div class="story-photo">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Golden croissants freshly baked in a neighborhood bakery" loading="lazy" />
+          <span class="photo-note">A LITTLE FLOUR. A LOT OF HEART.</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> A NOTE FROM OUR OVEN</p>
+          <h2>Good bread.<br /><em>Good people.</em><br />Good days.</h2>
+          <p>We believe the best things are made slowly, shared generously, and eaten while they're still a little warm. So that's what we do — honest ingredients, early mornings, and a fresh batch for the neighbourhood, every day.</p>
+          <a href="#visit" class="story-link">Come say hello <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="newsletter-mark" aria-hidden="true">✳</div>
+        <div class="newsletter-copy">
+          <p class="eyebrow">A LITTLE NOTE FROM THE BAKERY</p>
+          <h2>Good things, fresh from our oven.</h2>
+          <p>Seasonal specials, first dibs, and the occasional very good bun. No spam, promise.</p>
+        </div>
+        <form class="newsletter-form">
+          <label class="visually-hidden" for="email-address">Your email address</label>
+          <input id="email-address" type="email" placeholder="Your email address" required />
+          <button type="submit">Save me a seat <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <span class="visit-flower" aria-hidden="true">✳</span>
+        <p class="eyebrow">COME ON IN</p>
+        <h2>Your table's by the window.</h2>
+        <p>12 Morning Lane, Little India · Open every day, 7am–4pm</p>
+        <a href="mailto:hello@thedailyloaf.example">Say hello <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" aria-label="The Daily Loaf home">
+        <span class="brand-mark" aria-hidden="true">dl</span>
+        <span class="brand-name">the daily <strong>loaf</strong><small>BAKED WITH A LITTLE LOVE</small></span>
+      </a>
+      <p>Here's to the little things. And the second croissant.</p>
+      <span class="copyright">© 2026 The Daily Loaf. Made with a little love.</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Your basket" aria-hidden="true">
+      <div class="drawer-header">
+        <div><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>Your basket <span class="drawer-count">(0)</span></h2></div>
+        <button class="drawer-close" type="button" aria-label="Close basket">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span aria-hidden="true">♡</span><h3>Your basket's still warm and empty</h3><p>Pick a little treat for the road.</p><button class="continue-shopping" type="button">Back to the bakes</button></div>
+      <div class="cart-summary" id="cart-summary" hidden><div><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p>We'll sort the delivery details at checkout.</p><button class="checkout-button" type="button">Place your order <span aria-hidden="true">→</span></button></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
